@@ -1,0 +1,98 @@
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Parkinsans:wght@300..800&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+body{
+    font-family: "Inter", sans-serif;
+    background-color: #F5F5F4;
+}
+p{
+    color: #79716B;
+}
+
+.w1{
+    
+    background-color: rgb(255, 255, 255);
+    padding-top: 15px;
+    padding-bottom: 5px;
+    padding-left: 40px;
+}
+.w2{
+    margin-left: 50px;
+    margin-top: -30px;
+}
+
+.pb{
+    color: black;
+}
+
+.btn1{
+    background-color: rgb(255, 255, 255);
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 35px;
+    padding-right: 35px;
+    border-radius: 10px;
+    border-style: solid;
+    margin-left: 5px;
+    border-color: #D6D3D1;
+}
+
+.btn1u{
+    color: #005A9C;
+    background-color: #005b9c29;
+    border-style: solid;
+    border-color: #005A9C;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 35px;
+    padding-right: 35px;
+    border-radius: 10px;
+
+}
+
+.w3{
+    padding-left: 294px;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-right: 8px;
+    border-radius: 8px;
+    border-style: solid;
+    border-color: #D6D3D1;
+}
+
+.btn2{
+    color: #ffffff;
+    background-color:#005A9C;
+    border-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 130px;
+    padding-right: 130px;
+    border-radius: 10px;
+
+}
+
+.btn3{
+   
+    background-color:#d6d3d173;
+    border-style: none;
+    padding-top: 10px;
+    padding-bottom: 10px;
+    padding-left: 35px;
+    padding-right: 35px;
+    border-radius: 10px;
+    margin-left: 5px;
+}
+
+.w4{
+    background-color: #ffffff;
+    margin-left: 350px;
+    margin-right: 350px;
+    padding-top: 20px;
+    padding-bottom: 20px;
+    padding-left: 50px;
+    border-radius: 8px;
+}
+
+.w5{
+    margin-left: 130px;
+}

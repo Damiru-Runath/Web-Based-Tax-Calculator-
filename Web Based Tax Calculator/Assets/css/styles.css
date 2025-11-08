@@ -1,0 +1,62 @@
+@import url('https://fonts.googleapis.com/css2?family=Fugaz+One&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Montserrat:ital,wght@0,100..900;1,100..900&family=Parkinsans:wght@300..800&family=Zalando+Sans+SemiExpanded:ital,wght@0,200..900;1,200..900&display=swap');
+
+body{
+    font-family: "Inter", sans-serif;
+    margin-left: 150px;
+    margin-right: 150px;
+    background-color: #F5F5F4;
+}
+p{
+    color: #79716B;
+}
+
+.btnReset{
+    background-color:#005A9C ;
+    color: rgb(255, 255, 255);
+    padding: 7.5px;
+    border: none;
+    border-radius: 5px;
+    margin-left: 870px;
+    margin-top: -70px;
+    
+}
+
+.t{
+    background-color: rgb(255, 255, 255);
+    margin-top: 10px;
+    padding: 10px;
+    border-radius: 5px;
+    
+    
+}
+.t1{
+    margin-left: 50px;
+    margin-top: -25px;
+    margin-right: 300px;
+    margin-bottom: -20px;
+}
+
+.t2{
+    margin-top: 75px;
+}
+
+.t3{
+    background-color: rgb(255, 255, 255);
+    padding: 10px;
+    margin-right: 670px;
+    padding-top: 30px;
+    border-radius: 10px;
+    margin: 0;
+}
+
+.t4{
+    margin-left:20px;
+    color: black;
+}
+
+.t5{
+    margin-left:20px;
+    color: #79716B;
+    
+}
+

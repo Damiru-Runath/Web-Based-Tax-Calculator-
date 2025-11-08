@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <link rel="stylesheet" href="Assets/css/payable_Tax.css">
+    <title>Payable Tax</title>
+</head>
+<body>
+
+    <div class="p1">
+        <img src="Assets/image/payable.png" alt="">
+        <h4 class="p2">Payable Tax Calculator</h4>
+
+    </div>
+
+    <h1 style="text-align: center;"><b>Monthly Salary Tax Calculator</b></h1>
+    <p style="text-align: center;">Calculate your take-home pay based on progressive tax brackets and see a <br>detailed breakdown of your deductions.</p>
+
+
+    <div style="display: flex;">
+        <div class="p4">
+            <h2>Enter Your Salary</h2>
+            <p>Please enter your total salary before any deductions.</p>
+            <br>
+            <h4>Monthly Salary</h4>
+            <input type="number"  min="0" class="p3" id="v">
+            <div style="margin-top: 20px; display: flex;">
+                <button class="btn1" id="btn1"><b>Calculate Tax</b></button>
+                <a href="index.html"> <button class="btn2"><b>Clear</b></button></a>
+
+            </div>
+        </div>
+
+
+
+        <div class="p8">
+        <h2 style="margin-top: 80px;">Calculation Results</h2>
+
+        <div style="display: flex; margin-left: -12px; margin-top: 50px;">
+            <div class="p5">
+                <p style="text-align: center;">Tax Rate</p>
+                <h2 style="text-align: center; margin-top: 25px;"id="r">0%</h2>
+            </div>
+
+            <div class="p6" style="margin-left: -1090px;">
+                <p style="text-align: center; color: #C11007;">Total Tax Payable</p>
+                <h2 style="text-align: center; margin-top: -10px; color: #82181A;"id="tax">0.00</h2>
+            </div>
+
+            <div class="p7"style="margin-left: -1090px;">
+                <p style="text-align: center;color: #178236;">Net Monthly Salary</p>
+                <h2 style="text-align: center; margin-top: -10px; color: #0D542B;"id="s">0.00</h2>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    </div>
+
+    
+
+
+
+
+<script src="Assets/js/Payable_Tax.js"></script>
+
+    
+</body>
+</html>

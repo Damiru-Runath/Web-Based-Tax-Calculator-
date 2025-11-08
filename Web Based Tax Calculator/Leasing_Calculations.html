@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html >
+<head>
+    <link rel="stylesheet" href="Assets/css/payable_Tax.css">
+    <title>Leasing Calculator</title>
+</head>
+<body>
+
+    <div class="p1">
+        <img src="Assets/image/leasing.png" alt="">
+        <h4 class="p2">Leasing Calculator</h4>
+
+    </div>
+
+    <h1 style="text-align: center;"><b>Leasing Calculator</b></h1>
+    <p style="text-align: center;">Calculate your monthly installments, compare plans, or determine your maximum loan value.</p>
+
+
+    <div style="display: flex;">
+        <div class="p4">
+            <h2>Lease Details</h2>
+            <p>Enter your lease amount and interest rate to see your monthly payments.</p>
+            <br>
+            <h4>Lease Amount</h4>
+            <input type="number"  min="0" class="p3" id="a">
+
+            <h4>Annual Interest Rate</h4>
+            <input type="number"  min="0" class="p3" id="i">
+
+            <h4>Lease Term (Years)</h4>
+            <input type="number"  min="3" max="5" class="p3" id="n">
+
+            <div style="margin-top: 20px; display: flex;">
+                <button class="btn1" id="btn1" ><b>Calculate </b></button>
+                <a href="index.html"> <button class="btn2"><b>Clear</b></button></a>
+
+            </div>
+        </div>
+
+
+
+        <div class="p8">
+        <h2 style="margin-top: 80px;">Calculation Results</h2>
+
+        <div style="display: flex; margin-left: -12px; margin-top: 50px;">
+            <div class="p5">
+                <p style="text-align: center;">3 Year Term</p>
+                <h2 style="text-align: center; margin-top: 25px; color: #2AA63E;" id="y3">0.00</h2>
+                <p style="text-align: center;">per month </p>
+            </div>
+
+            <div class="p5" style="margin-left: -1090px;">
+                <p style="text-align: center; ">4 Year Term</p>
+                <h2 style="text-align: center; color: #2AA63E; " id="y4">0.00</h2>
+                <p style="text-align: center;">per month </p>
+            </div>
+
+            <div class="p5"style="margin-left: -1090px;">
+                <p style="text-align: center;">5 Year Term</p>
+                <h2 style="text-align: center; color: #2AA63E;" id="y5">0.00</h2>
+                <p style="text-align: center;">per month </p>
+            </div>
+
+        </div>
+    </div>
+
+
+
+    </div>
+
+    
+
+
+
+
+<script src="Assets/js/Leasing_Calculations.js"></script>
+
+    
+</body>
+</html>
